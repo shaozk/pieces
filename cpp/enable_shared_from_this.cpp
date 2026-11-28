@@ -11,7 +11,6 @@ public:
   void process() {
     auto self = shared_from_this();
     std::cout << self.use_count() << std::endl;
-    
   }
 };
 
